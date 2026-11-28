@@ -299,7 +299,7 @@ JoySDK.getInstance().payment(mActivity, productObject, new PaymentListener() {
 |---|---|
 | `createRole(String roleId)` | Role created successfully |
 | `tutorialCompleted()` | Player completes the newbie tutorial |
-| `purchargeCheckOut()` | Player taps any in-game payment point |
+| `purchaseCheckOut()` | Player taps any in-game payment point |
 | `paid(PaidType type)` | Player pays successfully |
 | `levelUp(int level)` | Player reaches a level |
 | `vipLevelUp(int level)` | Player reaches a VIP level |
@@ -320,7 +320,7 @@ JoySDK.getInstance().payment(mActivity, productObject, new PaymentListener() {
 try {
     JoySDK.tracking().createRole("roleid_123");
     JoySDK.tracking().tutorialCompleted();
-    JoySDK.tracking().purchargeCheckOut();
+    JoySDK.tracking().purchaseCheckOut();
     JoySDK.tracking().paid(PaidType.FIRST);
     JoySDK.tracking().levelUp(10);
     JoySDK.tracking().vipLevelUp(1);

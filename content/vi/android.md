@@ -299,7 +299,7 @@ JoySDK.getInstance().payment(mActivity, productObject, new PaymentListener() {
 |---|---|
 | `createRole(String roleId)` | Tạo nhân vật thành công |
 | `tutorialCompleted()` | Hoàn thành hướng dẫn tân thủ |
-| `purchargeCheckOut()` | Bấm vào bất kỳ điểm nạp nào trong game |
+| `purchaseCheckOut()` | Bấm vào bất kỳ điểm nạp nào trong game |
 | `paid(PaidType type)` | Nạp tiền thành công |
 | `levelUp(int level)` | Đạt level |
 | `vipLevelUp(int level)` | Đạt VIP level |
@@ -320,7 +320,7 @@ JoySDK.getInstance().payment(mActivity, productObject, new PaymentListener() {
 try {
     JoySDK.tracking().createRole("roleid_123");
     JoySDK.tracking().tutorialCompleted();
-    JoySDK.tracking().purchargeCheckOut();
+    JoySDK.tracking().purchaseCheckOut();
     JoySDK.tracking().paid(PaidType.FIRST);
     JoySDK.tracking().levelUp(10);
     JoySDK.tracking().vipLevelUp(1);
