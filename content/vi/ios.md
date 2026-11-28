@@ -2,6 +2,10 @@
 
 Tích hợp JoySDK vào dự án iOS bằng Objective-C: đăng nhập Apple/Facebook/Google, In-App Purchase (StoreKit), tracking AppsFlyer, Firebase Push & Crashlytics.
 
+## Bản phát hành {#releases}
+
+Tải bản SDK mới nhất (`JoySDK.xcframework`, `Assets.bundle`) và xem ghi chú phát hành tại **[Joy-iOS Releases](https://github.com/JoygameSDK/Joy-iOS/releases)**.
+
 ## Yêu cầu {#requirements}
 
 | Thành phần | Giá trị |

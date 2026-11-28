@@ -2,6 +2,10 @@
 
 Quản lý tài khoản, thanh toán Google Billing, tracking AppsFlyer, Crashlytics và Push Notification qua Firebase.
 
+## Bản phát hành {#releases}
+
+Tải bản SDK mới nhất (`joysdk_x.x.x.aar`) và xem ghi chú phát hành tại **[Joy-Android Releases](https://github.com/JoygameSDK/Joy-Android/releases)**.
+
 ## Yêu cầu {#requirements}
 
 | Thành phần | Phiên bản |

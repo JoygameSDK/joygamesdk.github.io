@@ -2,6 +2,10 @@
 
 Account management, Google Billing payments, AppsFlyer tracking, Crashlytics and push notifications via Firebase.
 
+## Releases {#releases}
+
+Get the latest SDK (`joysdk_x.x.x.aar`) and release notes from **[Joy-Android Releases](https://github.com/JoygameSDK/Joy-Android/releases)**.
+
 ## Requirements {#requirements}
 
 | Item | Version |

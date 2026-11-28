@@ -2,6 +2,10 @@
 
 Integrate JoySDK into iOS projects with Objective-C: Apple/Facebook/Google login, In-App Purchase (StoreKit), AppsFlyer tracking, Firebase Push & Crashlytics.
 
+## Releases {#releases}
+
+Get the latest SDK (`JoySDK.xcframework`, `Assets.bundle`) and release notes from **[Joy-iOS Releases](https://github.com/JoygameSDK/Joy-iOS/releases)**.
+
 ## Requirements {#requirements}
 
 | Item | Value |
